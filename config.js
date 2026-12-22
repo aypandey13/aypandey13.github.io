@@ -15,7 +15,7 @@ const CONFIG = {
     address: "", // optional: leave empty to hide
     linkedin: "https://linkedin.com/in/ayush-pandey13",
     github: "", // e.g. "https://github.com/aypandey13"
-    resumeUrl: "Ayush-Pandey-Resume.pdf", // PDF must sit next to index.html, or leave "" to hide
+    resumeUrl: "Ayush-Resume.pdf", // PDF must sit next to index.html, or leave "" to hide
   },
 
   // Visitor analytics. Fill in ONE of these, leave the other empty.
